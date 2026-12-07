@@ -1,0 +1,7 @@
+{
+  "format": "ufsr-v2-example",
+  "path_hash_seed": "0x1234567890ABCDEF",
+  "hello_path": "hello.txt",
+  "hello_content": "Hi\n",
+  "hello_hash": "0x20b5e3eeb4792c4"
+}
