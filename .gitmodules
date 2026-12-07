@@ -1,0 +1,16 @@
+[submodule "sdk/php"]
+	path = sdk/php
+	url = git@github.com:raidkon-world/unified-sdk-php.git
+	branch = master
+[submodule "sdk/go"]
+	path = sdk/go
+	url = git@github.com:raidkon-world/unified-sdk-go.git
+	branch = master
+[submodule "sdk/py"]
+	path = sdk/py
+	url = git@github.com:raidkon-world/unified-sdk-py.git
+	branch = master
+[submodule "sdk/ts"]
+	path = sdk/ts
+	url = git@github.com:raidkon-world/unified-sdk-ts.git
+	branch = master
